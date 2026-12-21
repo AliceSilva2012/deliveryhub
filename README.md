@@ -85,7 +85,7 @@ Os pratos são organizados em grid com foto, descrição, preço e selos visuais
 ### 3. Seção "Nossa História"
 Bloco institucional reforçando os pilares e diferenciais da hamburgueria (carne selecionada, entrega rápida e pagamento facilitado).
 
-<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/5089cf0e-1272-445c-8d2a-73012f26cda0" />
+<img width="1439" height="694" alt="image" src="https://github.com/user-attachments/assets/43219364-62c6-4817-a25a-087dd087df73" />
 
 ### 4. Pedido via WhatsApp & Contato
 Botões de ação (CTA) e rodapé com informações institucionais (horários, endereço, redes sociais) que abrem o WhatsApp (`wa.me`) com a mensagem de pedido pré-preenchida.
