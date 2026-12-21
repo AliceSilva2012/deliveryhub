@@ -100,3 +100,9 @@ graph TD
     style B fill:#e34f26,stroke:#fff,stroke-width:2px,color:#fff
     style C fill:#1572b6,stroke:#fff,stroke-width:2px,color:#fff
 ```
+
+---
+
+<div align="center">
+  <p>Gostou? Deixa uma estrela no repositório! ⭐️</p>
+</div>
