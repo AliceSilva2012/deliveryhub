@@ -33,6 +33,18 @@ O projeto conta com navegação rápida por âncoras entre as seções (*Início
 
 ---
 
+## 🧠 Fluxo da Arquitetura
+
+```mermaid
+flowchart LR
+    A[👤 Visitante / Navegador] -->|Navegação por âncoras| B[📄 index.html]
+    B -->|Estilização e layout| C[🎨 style.css]
+    B -->|Clique no botão de pedido| D[🔗 Link wa.me]
+    D -->|Redirecionamento com mensagem| E[💬 WhatsApp]
+```
+
+---
+
 ## 📊 Cardápio em Destaque
 
 Abaixo está uma amostra dos principais itens apresentados no cardápio do DeliveryHub:
@@ -55,6 +67,30 @@ Abaixo está uma amostra dos principais itens apresentados no cardápio do Deliv
   - Layouts responsivos construídos com **Flexbox** e **CSS Grid**.
   - Rolagem suave (`scroll-behavior: smooth`), tipografia personalizada e microinterações de `:hover` nos cards e botões.
 - **WhatsApp Click to Chat (`wa.me`):** Redirecionamento direto com parâmetros de texto codificados na URL.
+
+---
+
+## 📸 Demonstração das Funcionalidades
+
+### 1. Hero, Navegação & Métricas de Impacto
+A dobra inicial apresenta a proposta da hamburgueria com menu de navegação por âncoras (`#home`, `#cardapio`, `#sobre`, `#contato`) e indicadores de prova social (`+500 Clientes`, `Avaliação 4.8`, `Garantia de 40min`).
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/7740e097-93aa-455d-9439-0457bfc5d298" />
+
+### 2. Cardápio com Badges de Destaque
+Os pratos são organizados em grid com foto, descrição, preço e selos visuais para os itens mais vendidos (*Mais vendido*).
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/64a52ced-8068-4964-af4a-992d4e68b5af" />
+
+### 3. Seção "Nossa História"
+Bloco institucional reforçando os pilares e diferenciais da hamburgueria (carne selecionada, entrega rápida e pagamento facilitado).
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/5089cf0e-1272-445c-8d2a-73012f26cda0" />
+
+### 4. Pedido via WhatsApp & Contato
+Botões de ação (CTA) e rodapé com informações institucionais (horários, endereço, redes sociais) que abrem o WhatsApp (`wa.me`) com a mensagem de pedido pré-preenchida.
+
+<img width="1438" height="555" alt="image" src="https://github.com/user-attachments/assets/8324d947-f372-4bc7-963e-3169b3d72ff7" />
 
 ---
 
@@ -92,13 +128,11 @@ Abaixo está uma amostra dos principais itens apresentados no cardápio do Deliv
 
 ## 📁 Estrutura de Arquivos
 
-```mermaid
-graph TD
-    A[deliveryhub] --> B[index.html]
-    A --> C[style.css]
-
-    style B fill:#e34f26,stroke:#fff,stroke-width:2px,color:#fff
-    style C fill:#1572b6,stroke:#fff,stroke-width:2px,color:#fff
+```text
+deliveryhub/
+├── index.html   # Estrutura semântica da landing page e seções do cardápio
+├── style.css    # Estilização responsiva com Flexbox, CSS Grid e hover
+└── README.md
 ```
 
 ---
